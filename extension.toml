@@ -7,5 +7,10 @@ description = "Cooklang support."
 repository = "https://github.com/hugginsio/zed-cooklang"
 
 [grammars.cooklang]
-repository = "https://github.com/addcninblue/tree-sitter-cooklang"
-commit = "4ebe237c1cf64cf3826fc249e9ec0988fe07e58e"
+repository = "https://github.com/cooklang/tree-sitter-cooklang"
+rev = "e156545d31b807ebd765f60f17eab968c94e2964"
+
+[language_servers.cooklang]
+name = "CookCLI"
+languages = ["Cooklang"]
+language_ids = { Cooklang = "cooklang" }

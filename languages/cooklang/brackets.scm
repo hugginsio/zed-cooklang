@@ -1,1 +1,1 @@
-("{" @open "}" @close)
+(preparation "(" @open ")" @close)

@@ -1,0 +1,12 @@
+[package]
+name = "zed-cooklang"
+version = "1.3.3"
+edition = "2021"
+license = "BSD-3-Clause"
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+zed_extension_api = "=0.7.0"

@@ -1,36 +1,19 @@
-; Based off of https://github.com/nvim-treesitter/nvim-treesitter/blob/master/queries/cooklang/highlights.scm
-; SPDX-License-Identifier: Apache-2.0
-; Summary of changes:
-; - `@spell` removed from comment identifier
+["@" "#" "~"] @operator
+(ingredient_name) @variable
+(recipe_reference) @link_uri
+(cookware_name) @type
+(timer_name) @function
 
-(metadata) @comment
+(quantity_value) @number
+(percent_separator) @operator
+(quantity_unit) @constant
+(preparation_content) @string
+["(" ")"] @punctuation.bracket
 
-(comment) @comment
-
-[
-  "{"
-  "}"
-] @punctuation.bracket
-
-"%" @punctuation.special
-
-(ingredient
-  "@" @punctuation.delimiter
-  (name)? @string.special.symbol
-  (amount
-    (quantity)? @number
-    (units)? @constant)?)
-
-(timer
-  "~" @punctuation.delimiter
-  (name)? @string.special.symbol
-  (amount
-    (quantity)? @number
-    (units)? @constant)?)
-
-(cookware
-  "#" @punctuation.delimiter
-  (name)? @string.special.symbol
-  (amount
-    (quantity)? @number
-    (units)? @constant)?)
+(section_name) @title
+(recipe_note) @comment.doc
+[(comment) (block_comment)] @comment
+(metadata_key) @property
+(metadata_value) @string
+":" @punctuation.delimiter
+"---" @punctuation.special
